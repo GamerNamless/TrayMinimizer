@@ -1,6 +1,6 @@
 <div align="center">
 
-# TrayMinimizer
+# TrayMinimizer 
 
 **Лёгкая системная утилита для Windows 10/11, добавляющая кнопку «Свернуть в трей» в заголовок любых окон**
 
