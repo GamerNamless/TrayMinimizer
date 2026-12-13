@@ -1,0 +1,23 @@
+# Build outputs
+bin/
+obj/
+DisableTool/bin/
+DisableTool/obj/
+App/*.exe
+App/*.dll
+App/*.pdb
+App/*.deps.json
+App/*.runtimeconfig.json
+dist/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
