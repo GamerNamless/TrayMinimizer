@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="docs/titlebar-preview.png" alt="TrayMinimizer button aligned in custom browser titlebar" width="420" />
+<img src="docs/titlebar-preview.png" alt="TrayMinimizer button aligned in Windows 11 titlebar" width="360" />
 
 <sub>Кнопка «Свернуть в трей» автоматически подстраивается под высоту заголовка, шаг системных кнопок и обходит соседние элементы</sub>
 
